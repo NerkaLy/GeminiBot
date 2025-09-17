@@ -1,0 +1,17 @@
+Django==5.2.4
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.1
+drf-spectacular==0.27.1
+django-cors-headers==4.3.1
+# DATABASE
+redis==5.0.4
+mysqlclient>=2.2.4  # Utilisé pour MariaDB (si tu es sur Linux/macOS)
+pymysql>=1.1.0     # Décommente si tu es sur Windows et que tu utilises PyMySQL à la place de mysqlclient
+
+# Celery
+celery>=5.3
+django-celery-beat==2.6.0
+openpyxl>=3.1.2      # Pour exporter les résultats vers Excel
+
+google-genai
+python-dotenv 
